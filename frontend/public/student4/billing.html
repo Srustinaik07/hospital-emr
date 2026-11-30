@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hospital Management System</h1>
+   <a href="index.html">
+    <button>🏠 Home</button>
+</a>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Generate Bill</h2>
+
+        <input type="number" id="bill_patient_id" placeholder="Patient ID">
+
+        <input type="number" id="amount" placeholder="Amount">
+
+        <input type="date" id="bill_date">
+
+        <select id="payment_status">
+            <option value="Pending">Pending</option>
+            <option value="Paid">Paid</option>
+        </select>
+
+        <button onclick="addBill()">
+            Generate Bill
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

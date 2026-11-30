@@ -21,8 +21,6 @@ function Dashboard() {
 
         navigate("/");
     };
-    console.log(localStorage.getItem("token"));
-console.log(localStorage.getItem("user"));
 
    return (
     <div className="container mt-5">
