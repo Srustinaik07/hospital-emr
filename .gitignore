@@ -1,0 +1,8 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+.vscode/
+password.js.txt
+password.jss.txt
+password*
