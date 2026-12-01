@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hospital Management System</h1>
+    <a href="index.html">
+    <button>🏠 Home</button>
+</a>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Add Patient</h2>
+
+        <input type="text" id="first_name" placeholder="First Name" required>
+
+        <input type="text" id="last_name" placeholder="Last Name" required>
+
+        <input type="text" id="gender" placeholder="Gender" required>
+
+        <input type="date" id="dob" required>
+
+        <input type="text" id="blood_group" placeholder="Blood Group" required>
+
+        <input type="text" id="phone" placeholder="Phone Number" required>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <input type="text" id="address" placeholder="Address" required>
+
+        <button onclick="addPatient()">Add Patient</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

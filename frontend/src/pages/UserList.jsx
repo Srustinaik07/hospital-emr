@@ -33,7 +33,6 @@ function UserList() {
         const token =
     localStorage.getItem("token");
 
-alert("TOKEN = " + token);
 
         await axios.put(
             `http://localhost:5000/api/users/${user.user_id}`,
@@ -99,7 +98,6 @@ alert("TOKEN = " + token);
             const token =
                 localStorage.getItem("token");
 
-            console.log("TOKEN:", token);
 
             const response =
                 await axios.get(
@@ -111,13 +109,11 @@ alert("TOKEN = " + token);
                     }
                 );
 
-            console.log("USERS:", response.data);
 
             setUsers(response.data);
 
         } catch (error) {
 
-            console.log("FULL ERROR:", error);
 
             if (error.response) {
                 alert(
